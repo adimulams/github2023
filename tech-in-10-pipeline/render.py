@@ -28,7 +28,7 @@ def ease(x): x=max(0,min(1,x)); return 1-(1-x)**3
 def rr(d,box,fill,outline,wd=3,r=26): d.rounded_rectangle([v*S for v in box],radius=r*S,fill=fill,outline=outline,width=wd*S)
 def ctext(d,txt,cx,y,f,col): w=d.textlength(txt,font=f); d.text((cx*S-w/2,y*S),txt,font=f,fill=col)
 def fit(d,txt,size,w,maxw):
-    while d.textlength(txt,font=font(size,w))/S>maxw and size>30: size-=2
+    while d.textlength(txt,font=font(size,w))/S>maxw and size>20: size-=2
     return font(size,w),size
 def glow(im,box,k):
     g=Image.new("RGBA",im.size,(0,0,0,0)); gd=ImageDraw.Draw(g)
